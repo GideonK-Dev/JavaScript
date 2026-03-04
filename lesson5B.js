@@ -29,8 +29,8 @@ addition(50,70)
 
 // subtraction
 
-const subtraction=(x,y)=>{
-    let subtraction=x-y
+const subtraction=(num1,num2)=>{
+    let subtraction=num1-num2
     console.log(`The subtraction is ${subtraction}`);
     
 }

@@ -15,6 +15,8 @@ let person={
     age:21,
     isAdmin:true
 }
+person.grade="A"
+person["School"]="Nairobi School"
 
 console.log(person);
 console.log(person.username);
